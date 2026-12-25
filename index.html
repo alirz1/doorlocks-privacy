@@ -45,13 +45,9 @@ li{margin:6px 0}
 <li><strong>Sharing:</strong> the app does not send your home or your location to the developer or to Schlage. Only the map service learns the rough area, as described above. Google's privacy policy applies to how Google Play services works out your location.</li>
 </ul>
 <p>You can turn the alert off in the app, or take away the location permission in Android settings. Everything else keeps working.</p>
-<h2>Installing apps and typing on a watch</h2>
-<p>These optional tools connect your phone directly to your watch over your own Wi-Fi, using the watch's Wireless debugging.</p>
-<ul>
-<li><strong>Pairing:</strong> the phone keeps a key so the watch recognises it next time.</li>
-<li><strong>Installing:</strong> an app file you pick is copied into the app's private storage and sent to your watch.</li>
-<li><strong>Typing:</strong> a small helper keyboard on the watch puts the text you type on your phone into the field open on the watch. It tells the phone which app the field belongs to, the field's label and whether it is a password field. The text, which may include passwords, goes only to your watch. Neither side saves or logs it.</li>
-</ul>
+<h2>Older versions: installing apps and typing on a watch</h2>
+<p>Version 2.3 removed these tools. In version 2.2 and earlier, they connect your phone directly to your watch over your own Wi-Fi, using the watch's Wireless debugging. App files you pick and text you type, which may include passwords, go only to your watch. The typed text is not saved or logged. The watch tells the phone which app and field the text goes into.</p>
+<p>If you used them, two things stay after you update: a key in the app's private storage on the phone, which is no longer used, and the helper keyboard on the watch if you used typing. Clearing the phone app's storage or uninstalling it erases the key. You can uninstall the keyboard, called Phone keyboard, on the watch.</p>
 <h2>Who receives data</h2>
 <ul>
 <li><strong>Schlage (Allegion) and its service providers,</strong> including Amazon Web Services for sign-in: your account email, the sign-in proof and session details, and your lock requests. Like any internet service, they also see your IP address.</li>
@@ -67,12 +63,12 @@ li{margin:6px 0}
 <li><strong>Sign out</strong> erases the Schlage sign-in and the saved lock readings on that device. Sign out on the phone and the watch separately.</li>
 <li>The home location, alert settings and latest alert details stay on the phone after you turn the alert off or sign out. To erase them, clear the app's storage in Android settings or uninstall the app.</li>
 <li>Map pieces that were loaded stay in the app's private storage, up to about 50 MB, so they need not be loaded again. They are erased in the same way.</li>
-<li>Uninstalling the app erases everything it saved on that device. If you used the typing tool, also uninstall its helper keyboard on the watch.</li>
+<li>Uninstalling the app erases everything it saved on that device.</li>
 <li>TapLatch does not create accounts. To delete your Schlage account or the data Schlage holds, contact Schlage.</li>
 </ul>
 <h2>Permissions</h2>
 <ul>
-<li><strong>Internet:</strong> to reach Schlage's service and the map service, and your watch over Wi-Fi.</li>
+<li><strong>Internet:</strong> to reach Schlage's service and the map service.</li>
 <li><strong>View network connections:</strong> lets the map see whether the phone is online.</li>
 <li><strong>Location, including in the background:</strong> only for the arrival alert.</li>
 <li><strong>Notifications, on the phone and the watch:</strong> to show the arrival alert.</li>
