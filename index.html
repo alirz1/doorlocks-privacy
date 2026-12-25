@@ -29,14 +29,17 @@ li{margin:6px 0}
 </ul>
 <h2>Your Schlage account</h2>
 <p>You sign in on your phone with the email and password of your Schlage account. The app saves them, with the session details Schlage returns, encrypted by a key held in the device's Android Keystore. It uses them to sign in to Schlage's service. Your email is sent to that service. Your password itself is not; the app sends a calculated proof that you know it.</p>
-<p>The watch app never asks you to type your password. If you tap <strong>Sign in on the watch</strong> on your phone, the phone sends your email and password to TapLatch on your own watch, through Google Play services. The watch saves them encrypted in the same way.</p>
+<p>The watch app never asks you to type your password. If you tap <strong>Sign in on the watch</strong> on your phone, the phone sends your email and password to TapLatch on your own watch, through Google Play services. The watch saves them encrypted in the same way. The phone notes only that the watch accepted the sign-in.</p>
 <h2>Your locks</h2>
 <p>The app asks Schlage's service for your locks and sends it your lock and unlock commands. It keeps the last reading on the phone and watch: each lock's ID, name, model type, battery level, whether it is locked and online, and the time of the reading.</p>
 <h2>Location</h2>
-<p>The arrival alert is optional and off until you turn it on. When you are near home with Android Auto running, it offers to unlock one door you chose. Nothing unlocks until you tap it.</p>
+<p>The arrival alert is optional and off until you turn it on. When you come home, it offers to unlock one door you chose. You choose whether it shows on your phone, the car screen or your watch. Nothing unlocks until you tap it.</p>
 <ul>
 <li><strong>Setting home:</strong> when you tap the button to set home, the app reads your precise location once and saves it on your phone.</li>
-<li><strong>Noticing that you arrive:</strong> <strong>TapLatch uses location in the background, even when the app is closed or not in use,</strong> so that your phone can tell it when you come near home. Google Play services on your phone does this. The app receives only the arrival event and keeps no record of where you have been.</li>
+<li><strong>Noticing that you arrive:</strong> <strong>TapLatch uses location in the background, even when the app is closed or not in use,</strong> so that your phone can tell it when you come near home. Google Play services on your phone watches the area around home and tells the app when you enter or leave it.</li>
+<li><strong>Short distances:</strong> if you choose 100 m or less, the app also reads your phone's position itself when you come within about 1.5 km of home, for at most 10 minutes at a time. This includes positions your phone is already working out for other apps, such as maps. The app compares each position with home on your phone and does not save it.</li>
+<li><strong>What is saved:</strong> your home, your alert settings, the time you last left home (erased when you return), and a few details of the latest alert, such as its door and time. These stay on your phone. The app keeps no record of where you have been.</li>
+<li><strong>Alert on your watch:</strong> if you choose Watch, the phone sends the alert's text, with the door's name and ID, to TapLatch on your own watch through Google Play services. The watch tells the phone when you tap or dismiss it, or if it can't show it. If you chose only Watch and it can't show there, the alert shows on your phone. When you tap Unlock, the watch app checks that the watch is unlocked and, where the watch can tell, that it is being worn. No location is sent to the watch.</li>
 <li><strong>Sharing:</strong> the app does not send your home or your location to the developer or to Schlage. Google's privacy policy applies to how Google Play services works out your location.</li>
 </ul>
 <p>You can turn the alert off in the app, or take away the location permission in Android settings. Everything else keeps working.</p>
@@ -59,7 +62,7 @@ li{margin:6px 0}
 <ul>
 <li>Data stays on your device until you delete it. The developer holds no copy.</li>
 <li><strong>Sign out</strong> erases the Schlage sign-in and the saved lock readings on that device. Sign out on the phone and the watch separately.</li>
-<li>The home location and alert settings stay on the phone after you turn the alert off or sign out. To erase them, clear the app's storage in Android settings or uninstall the app.</li>
+<li>The home location, alert settings and latest alert details stay on the phone after you turn the alert off or sign out. To erase them, clear the app's storage in Android settings or uninstall the app.</li>
 <li>Uninstalling the app erases everything it saved on that device. If you used the typing tool, also uninstall its helper keyboard on the watch.</li>
 <li>TapLatch does not create accounts. To delete your Schlage account or the data Schlage holds, contact Schlage.</li>
 </ul>
@@ -67,7 +70,7 @@ li{margin:6px 0}
 <ul>
 <li><strong>Internet:</strong> to reach Schlage's service, and your watch over Wi-Fi.</li>
 <li><strong>Location, including in the background:</strong> only for the arrival alert.</li>
-<li><strong>Notifications:</strong> to show the arrival alert.</li>
+<li><strong>Notifications, on the phone and the watch:</strong> to show the arrival alert.</li>
 <li><strong>Run at startup:</strong> to keep the arrival alert working after the phone restarts.</li>
 </ul>
 <h2>Children</h2>
