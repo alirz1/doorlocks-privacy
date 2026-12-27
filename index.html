@@ -17,7 +17,7 @@ li{margin:6px 0}
 <body>
 <main>
 <h1>Privacy Policy for TapLatch</h1>
-<p>Last updated: 25 December 2026</p>
+<p>Last updated: 27 December 2026</p>
 <p>This policy covers TapLatch (previously called Door Locks) for Android phones, Android Auto and Wear OS watches. It locks and unlocks Schlage Wi-Fi locks that are already set up in your own Schlage account. The developer is alirzapps. Contact: <a href="mailto:alirzapps@gmail.com">alirzapps@gmail.com</a>.</p>
 <p>TapLatch is an independent app. It is not made, approved or supported by Schlage or Allegion.</p>
 <h2>Summary</h2>
@@ -33,6 +33,7 @@ li{margin:6px 0}
 <p>The watch app never asks you to type your password. If you tap <strong>Sign in on the watch</strong> on your phone, the phone sends your email and password to TapLatch on your own watch, through Google Play services. The watch saves them encrypted in the same way. The phone notes only that the watch accepted the sign-in.</p>
 <h2>Your locks</h2>
 <p>The app asks Schlage's service for your locks and sends it your lock and unlock commands. It keeps the last reading on the phone and watch: each lock's ID, name, model type, battery level, whether it is locked and online, and the time of the reading.</p>
+<p>If you put a door on a watch face, the watch app gives that watch face the door's name, whether it is locked, any problem such as being offline and, if the reading is old, its time. It also reads your locks from Schlage's service in the background from time to time to keep this up to date. The watch saves which door you chose for each spot. Your Schlage sign-in is never given to a watch face. Remove the door from the watch face to stop this.</p>
 <h2>Location</h2>
 <p>The arrival alert is optional and off until you turn it on. When you come home, it offers to unlock one door you chose. You choose whether it shows on your phone, the car screen or your watch. Nothing unlocks until you tap it.</p>
 <ul>
@@ -54,13 +55,13 @@ li{margin:6px 0}
 <li><strong>Google:</strong> Google Play services provides location and the connection between phone and watch, and Android Auto shows your doors on the car screen.</li>
 <li><strong>OpenFreeMap,</strong> run by Hyperknot Software Kft. in Hungary and delivered through Cloudflare: requests for map squares and lettering, with your IP address, the app's name and version, the map software's version, your Android version and your phone's processor type. No account, key or cookie is sent. OpenFreeMap says its access logs hold no IP addresses, but its error logs may hold the IP address and the address of a failed request. It says it deletes both after 7 days, and security logs after at most 30 days.</li>
 </ul>
-<p>Their own privacy policies apply: <a href="https://www.allegion.com/corp/en/footer/privacy-statement/en.html">Allegion</a>, <a href="https://policies.google.com/privacy">Google</a> and <a href="https://openfreemap.org/privacy">OpenFreeMap</a>. Nobody else receives data from the app.</p>
+<p>Their own privacy policies apply: <a href="https://www.allegion.com/corp/en/footer/privacy-statement/en.html">Allegion</a>, <a href="https://policies.google.com/privacy">Google</a> and <a href="https://openfreemap.org/privacy">OpenFreeMap</a>. If you put a door on a watch face, the maker of that face decides what it does with the door's name and status. Nobody else receives data from the app.</p>
 <h2>Security</h2>
 <p>Connections to Schlage's service and the map service are encrypted with HTTPS. The Schlage sign-in is encrypted on the device. Other saved data is in the app's private storage, which other apps can't read. The app is excluded from Android backup.</p>
 <h2>Keeping and deleting</h2>
 <ul>
 <li>Data stays on your device until you delete it. The developer holds no copy.</li>
-<li><strong>Sign out</strong> erases the Schlage sign-in and the saved lock readings on that device. Sign out on the phone and the watch separately.</li>
+<li><strong>Sign out</strong> erases the Schlage sign-in and the saved lock readings on that device, and on the watch also the doors chosen for watch faces. Sign out on the phone and the watch separately.</li>
 <li>The home location, alert settings and latest alert details stay on the phone after you turn the alert off or sign out. To erase them, clear the app's storage in Android settings or uninstall the app.</li>
 <li>Map pieces that were loaded stay in the app's private storage, up to about 50 MB, so they need not be loaded again. They are erased in the same way.</li>
 <li>Uninstalling the app erases everything it saved on that device.</li>
@@ -69,7 +70,7 @@ li{margin:6px 0}
 <h2>Permissions</h2>
 <ul>
 <li><strong>Internet:</strong> to reach Schlage's service and the map service.</li>
-<li><strong>View network connections:</strong> lets the map see whether the phone is online.</li>
+<li><strong>View network connections:</strong> on the phone, lets the map see whether it is online. On the watch, lets the app say how it is connected when a door doesn't respond.</li>
 <li><strong>Location, including in the background:</strong> only for the arrival alert.</li>
 <li><strong>Notifications, on the phone and the watch:</strong> to show the arrival alert.</li>
 <li><strong>Run at startup:</strong> to keep the arrival alert working after the phone restarts.</li>
